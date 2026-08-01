@@ -59,3 +59,13 @@ Mostrar de manera práctica cómo se integran:
 
 LocalStorage guarda los registros únicamente en el navegador de cada persona.
 Una aplicación real necesita un backend y una base de datos.
+
+
+## Almacenamiento de inscripciones
+
+Las inscripciones se guardan con `LocalStorage`. Esto significa que:
+
+- Permanecen después de recargar o cerrar la página.
+- Se guardan únicamente en el navegador y dispositivo utilizado.
+- No se comparten automáticamente con otros usuarios.
+- Para almacenamiento centralizado se necesita un backend y una base de datos.

@@ -463,3 +463,10 @@ textarea:focus {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* CONTADOR DE PERSONAS INSCRITAS */
+.contador {
+    margin: 8px 0 0;
+    color: var(--texto-suave);
+}
